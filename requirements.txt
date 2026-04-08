@@ -1,0 +1,7 @@
+fastmcp
+python-dotenv
+pyotp
+smartapi-python
+logzero
+requests
+websocket-client
